@@ -1,0 +1,100 @@
+.input{
+    width: 600px;
+    height: 40px;
+}
+.title{
+    flex-wrap: wrap;
+    display: inline-block;
+    display:flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+.content{
+    display: flex;
+    gap: 20px;
+}
+.search{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+.topic{
+    display: flex;
+
+}
+.topic img{
+    width: 300px;
+}
+button{
+    border-radius: 20px;
+    width: 100px;
+    background-color: black;
+    color: white;
+}
+button:hover{
+    color:slategray;
+    cursor: pointer;
+}
+.last:hover{
+    cursor: pointer;
+
+}
+.menu{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.menu h3:hover{
+    border-bottom: 2px black solid;
+    cursor: pointer;
+}
+.content h3:hover{
+    border-bottom: 2px black solid;
+    cursor: pointer;
+}
+.search input{
+    width: 600px;
+    height: 40px;
+    border-radius: 30px;
+
+}
+.search{
+    justify-content: center;
+}
+.topic2 img{
+    width: 700px;
+    height: 500px;
+}
+.topic2{
+    width:1350px;
+    height:600pxpx;
+    background-color:green;
+    flex-wrap: wrap;
+    display: flex;
+}
+.topic1{
+    display: flex;
+    justify-content: center;
+}
+@media screen and (max-width:600px) {
+    body{
+        font-size: 16px;
+    }
+    
+}
+.vertical{
+     display: flex;
+     border-left: 1px solid black;
+     height: 500px;
+     margin-left: 30px;
+}
+.content12 h1{
+    flex-wrap: wrap;
+    display: flex;
+    margin-left: 150px;
+    color:blanchedalmond;
+
+}
+
